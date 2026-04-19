@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>V-FIT Gym — Gym & Fitness in Coimbatore</title>
+<meta name="description" content="V-FIT Gym in Coimbatore — Gym & Fitness. Quality services, affordable prices. Call +919944962266 or WhatsApp us today.">
+<meta property="og:title" content="V-FIT Gym — Coimbatore">
+<meta property="og:description" content="Transform your fitness journey at undefined. Modern equipment, expert trainers, and flexible timings to help you achieve your health goals.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#1a1a1a;--accent:#FF4500;--text:#ffffff;--sub:rgba(255,255,255,0.75);--card:rgba(255,255,255,0.05);--bdr:rgba(255,255,255,0.1);--f1:'Plus Jakarta Sans',serif;--f2:'Inter',sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--f2);overflow-x:hidden;padding-bottom:70px}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:1000;background:rgba(26,26,26,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--bdr);padding:0 5%}
+.ni{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--f1);font-size:1.5rem;font-weight:700;color:var(--accent)}
+.nl{display:flex;gap:24px;list-style:none}
+.nl a{color:var(--text);font-size:.88rem;font-weight:500;transition:.3s;opacity:.85}
+.nl a:hover{color:var(--accent);opacity:1}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.ham span{width:24px;height:2px;background:var(--text);border-radius:2px;transition:.3s}
+.mm{display:none;position:fixed;top:0;left:0;width:100%;height:100vh;background:var(--bg);padding:80px 5%;z-index:998;flex-direction:column;align-items:center;justify-content:center}
+.mm.open{display:flex}
+.mm a{display:block;padding:16px 0;color:var(--text);font-size:1.2rem;font-weight:600;text-align:center;border-bottom:1px solid var(--bdr);width:100%}
+
+/* HERO */
+.hero{height:100vh;position:relative;overflow:hidden}
+.hs{position:absolute;inset:0;background-size:cover;background-position:center;transition:opacity 1s;opacity:0}
+.hs.a{opacity:1}
+.ho{position:absolute;inset:0;background:linear-gradient(135deg, rgba(0,0,0,0.8), rgba(255,69,0,0.3))}
+.hc{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 8%;max-width:850px}
+.htag{background:var(--accent);color:#fff;padding:6px 18px;border-radius:20px;font-size:.78rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:20px;display:inline-block;width:fit-content}
+.hc h1{font-family:var(--f1);font-size:clamp(2.4rem,6vw,4.5rem);font-weight:800;line-height:1.08;margin-bottom:20px;color:#ffffff}
+.hc p{font-size:1.1rem;line-height:1.7;color:rgba(255,255,255,0.85);margin-bottom:32px;max-width:600px}
+.hbtns{display:flex;gap:14px;flex-wrap:wrap}
+.bp{background:var(--accent);color:#fff;padding:14px 32px;border-radius:8px;font-weight:600;font-size:.95rem;transition:transform .3s,box-shadow .3s;display:inline-block}
+.bp:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,0,0,.25)}
+.bo{border:2px solid #ffffff;color:#ffffff;padding:13px 30px;border-radius:8px;font-weight:600;font-size:.95rem;transition:.3s;display:inline-block}
+.bo:hover{background:#ffffff;color:var(--bg)}
+.hdots{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:2}
+.hd{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.4);cursor:pointer;transition:.3s}
+.hd.a{background:var(--accent);width:28px;border-radius:5px}
+
+/* SECTIONS */
+section{padding:80px 8%}
+.stag{color:var(--accent);font-size:.78rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+.stitle{font-family:var(--f1);font-size:clamp(1.7rem,4vw,2.8rem);font-weight:700;margin-bottom:14px}
+.ssub{color:var(--sub);font-size:.95rem;line-height:1.7;max-width:600px;margin-bottom:40px}
+
+/* TRUST BAR */
+.trust{background:var(--accent);padding:50px 8%}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.ti .num{font-family:var(--f1);font-size:2.5rem;font-weight:800;color:#fff}
+.ti p{color:rgba(255,255,255,.85);font-size:.85rem;margin-top:4px}
+
+/* ABOUT */
+.agrid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.aimg{border-radius:14px;overflow:hidden;height:400px}
+.aimg img{width:100%;height:100%;object-fit:cover}
+.atxt h2{font-family:var(--f1);font-size:2rem;font-weight:700;margin-bottom:18px}
+.atxt p{color:var(--sub);line-height:1.8;margin-bottom:14px}
+
+/* SERVICES */
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.sc{background:var(--card);border:1px solid var(--bdr);border-radius:14px;padding:28px;transition:transform .3s,border-color .3s}
+.sc:hover{transform:translateY(-5px);border-color:var(--accent)}
+.si{width:48px;height:48px;background:var(--accent);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.si svg{width:24px;height:24px;color:#fff;flex-shrink:0}
+.sc h3{font-family:var(--f1);font-size:1.1rem;font-weight:600;margin-bottom:8px}
+.sc p{color:var(--sub);font-size:.88rem;line-height:1.6}
+
+/* SPOTLIGHT */
+.spot{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.spot-img{border-radius:14px;overflow:hidden;height:380px}
+.spot-img img{width:100%;height:100%;object-fit:cover}
+.spot-txt h2{font-family:var(--f1);font-size:2rem;font-weight:700;margin-bottom:16px}
+.spot-txt p{color:var(--sub);line-height:1.7;margin-bottom:20px}
+
+/* WHY CHOOSE */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
+.wc{background:var(--card);border:1px solid var(--bdr);border-radius:14px;padding:28px;text-align:center;transition:.3s}
+.wc:hover{transform:translateY(-4px);border-color:var(--accent)}
+.wi{width:48px;height:48px;background:var(--accent);border-radius:10px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.wi svg{width:24px;height:24px;color:#fff;flex-shrink:0}
+.wc h3{font-family:var(--f1);font-size:1.05rem;font-weight:600;margin-bottom:8px}
+.wc p{color:var(--sub);font-size:.85rem;line-height:1.6}
+
+/* PROCESS */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px}
+.pc{text-align:center;padding:28px}
+.pnum{width:48px;height:48px;background:var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-family:var(--f1);font-size:1.3rem;font-weight:800;color:#fff}
+.pc h3{font-family:var(--f1);font-size:1.05rem;font-weight:600;margin-bottom:8px}
+.pc p{color:var(--sub);font-size:.85rem;line-height:1.6}
+
+/* GALLERY */
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.gi{height:200px;border-radius:12px;overflow:hidden}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gi:hover img{transform:scale(1.06)}
+
+/* PRICING */
+.prgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}
+.prc{background:var(--card);border:1px solid var(--bdr);border-radius:14px;padding:32px;text-align:center;transition:.3s;position:relative}
+.prc.ft{border-color:var(--accent);transform:scale(1.03)}
+.prc h3{font-family:var(--f1);font-size:1.2rem;font-weight:700;margin-bottom:10px}
+.prc .pr{font-size:2.5rem;font-weight:800;color:var(--accent);margin:14px 0}
+.prc ul{list-style:none;margin:18px 0;text-align:left}
+.prc ul li{padding:7px 0;color:var(--sub);font-size:.88rem;display:flex;align-items:center;gap:8px}
+.prc ul li:before{content:'';width:18px;height:18px;border-radius:50%;background:var(--accent);flex-shrink:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpolyline points='20,6 9,17 4,12'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center}
+
+/* TESTIMONIALS */
+.tsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.tc{background:var(--card);border:1px solid var(--bdr);border-radius:14px;padding:28px;transition:.3s}
+.tc:hover{transform:translateY(-4px)}
+.stars{display:flex;gap:3px;margin-bottom:14px}
+.stars svg{width:16px;height:16px;fill:var(--accent);color:var(--accent)}
+.tc blockquote{color:var(--sub);font-style:italic;line-height:1.7;margin-bottom:18px;font-size:.92rem}
+.rv{display:flex;align-items:center;gap:12px}
+.ra{width:40px;height:40px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:.9rem}
+.ri h4{font-weight:600;font-size:.9rem}
+.ri span{color:var(--sub);font-size:.78rem}
+
+/* OFFERS */
+.ogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.oc{background:var(--accent);border-radius:14px;padding:32px;color:#fff}
+.oc h3{font-size:1.2rem;font-weight:700;margin-bottom:10px}
+.oc p{opacity:.9;line-height:1.6;margin-bottom:16px;font-size:.9rem}
+.oc .badge{display:inline-block;background:rgba(255,255,255,.2);padding:6px 14px;border-radius:20px;font-size:.8rem;font-weight:600}
+
+/* TEAM */
+.tmgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px}
+.tmc{background:var(--card);border:1px solid var(--bdr);border-radius:14px;overflow:hidden;transition:.3s}
+.tmc:hover{transform:translateY(-4px)}
+.tmph{height:240px;overflow:hidden}
+.tmph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.tmc:hover .tmph img{transform:scale(1.04)}
+.tmi{padding:18px;text-align:center}
+.tmi h3{font-family:var(--f1);font-size:1rem;font-weight:600;margin-bottom:4px}
+.tmi p{color:var(--accent);font-size:.82rem;font-weight:500}
+
+/* FAQ */
+.flist{max-width:800px}
+.fi{border:1px solid var(--bdr);border-radius:10px;margin-bottom:12px;overflow:hidden}
+.fq{padding:18px 20px;background:var(--card);cursor:pointer;font-weight:600;display:flex;justify-content:space-between;align-items:center;font-size:.95rem}
+.fa{padding:0 20px;max-height:0;overflow:hidden;transition:all .3s}
+.fi.act .fa{max-height:200px;padding:18px 20px}
+.fa p{color:var(--sub);line-height:1.6;font-size:.9rem}
+.ft{color:var(--accent);font-size:1.1rem;transition:transform .3s;font-weight:700}
+.fi.act .ft{transform:rotate(45deg)}
+
+/* CONTACT */
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.ci h3{font-family:var(--f1);font-size:1.3rem;margin-bottom:20px}
+.citem{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.cic{width:40px;height:40px;background:var(--accent);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.cic svg{width:18px;height:18px;color:#fff}
+.citem h4{font-size:.9rem;font-weight:600}
+.citem p{color:var(--sub);font-size:.85rem}
+.mapw{border-radius:12px;overflow:hidden;height:100%;min-height:300px}
+.mapw iframe{width:100%;height:100%;border:0}
+
+
+
+/* WHATSAPP FLOAT */
+.wf{position:fixed;bottom:80px;right:20px;z-index:999;background:#25D366;border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.35);transition:transform .3s}
+.wf:hover{transform:scale(1.1)}
+.wf svg{width:28px;height:28px;fill:#fff}
+
+/* MOBILE BOTTOM NAV */
+.mn{position:fixed;bottom:0;left:0;width:100%;background:var(--bg);border-top:1px solid var(--bdr);z-index:1000;display:none;padding:8px 0 env(safe-area-inset-bottom,8px)}
+.mni{display:flex;justify-content:space-around;align-items:center}
+.mna{display:flex;flex-direction:column;align-items:center;padding:6px 12px;text-decoration:none;color:var(--sub);font-size:.68rem;gap:3px;transition:.2s}
+.mna svg{width:20px;height:20px;flex-shrink:0}
+.mna.wa{color:#25D366}
+.mna.wa svg{fill:#25D366}
+
+/* FOOTER */
+footer{background:var(--card);border-top:1px solid var(--bdr);padding:40px 8%;text-align:center}
+.fc h3{font-family:var(--f1);margin-bottom:12px}
+.fc p{color:var(--sub);line-height:1.6;margin-bottom:16px;font-size:.9rem}
+.fb{border-top:1px solid var(--bdr);padding-top:18px;margin-top:24px;color:var(--sub);font-size:.82rem}
+.fb a{color:var(--accent)}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .agrid,.cgrid,.spot{grid-template-columns:1fr;gap:30px}
+  .prgrid{grid-template-columns:1fr}
+  .tgrid{grid-template-columns:1fr 1fr}
+  .mn{display:block}
+  .wf{bottom:80px;right:14px;width:50px;height:50px}
+  .wf svg{width:24px;height:24px}
+  .ham{display:flex}
+  .nl{display:none}
+  .hc{padding:0 5%}
+  section{padding:60px 5%}
+  .aimg,.spot-img{height:260px}
+  body{padding-bottom:80px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav><div class="ni">
+  <a href="#home" class="logo">VG</a>
+  <ul class="nl">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="ham" onclick="document.getElementById('mm').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></nav>
+<div class="mm" id="mm">
+  <a href="#about" onclick="document.getElementById('mm').classList.remove('open')">About</a>
+  <a href="#services" onclick="document.getElementById('mm').classList.remove('open')">Services</a>
+  <a href="#gallery" onclick="document.getElementById('mm').classList.remove('open')">Gallery</a>
+  <a href="#pricing" onclick="document.getElementById('mm').classList.remove('open')">Pricing</a>
+  <a href="#reviews" onclick="document.getElementById('mm').classList.remove('open')">Reviews</a>
+  <a href="#contact" onclick="document.getElementById('mm').classList.remove('open')">Contact</a>
+</div>
+
+<!-- 1. HERO -->
+<section id="home" class="hero">
+  <div class="hs a" style="background-image:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=80')"></div>
+  <div class="hs" style="background-image:url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&q=80')"></div>
+  <div class="ho"></div>
+  <div class="hc">
+    <div class="htag">Coimbatore's Trusted Gym</div>
+    <h1>Transform Your Fitness Journey</h1>
+    <p>Transform your fitness journey at undefined. Modern equipment, expert trainers, and flexible timings to help you achieve your health goals.</p>
+    <div class="hbtns">
+      <a href="https://wa.me/919944962266?text=Hi%2C%20I%20found%20your%20website%20and%20want%20to%20know%20more%20about%20V-FIT%20Gym" class="bp">WhatsApp Us</a>
+      <a href="tel:+919944962266" class="bo">Call Now</a>
+    </div>
+  </div>
+  <div class="hdots"><div class="hd a"></div><div class="hd"></div></div>
+</section>
+
+<!-- 2. TRUST BAR -->
+<div class="trust"><div class="tgrid">
+  <div class="ti"><div class="num">300+</div><p>Members</p></div><div class="ti"><div class="num">20+</div><p>Equipment</p></div><div class="ti"><div class="num">4+</div><p>Years Experience</p></div><div class="ti"><div class="num">95%</div><p>Results Rate</p></div>
+</div></div>
+
+<!-- 3. ABOUT -->
+<section id="about">
+  <div class="stag">About Us</div>
+  <h2 class="stitle">Welcome to V-FIT Gym</h2>
+  <div class="agrid">
+    <div class="aimg"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=80" alt="V-FIT Gym Coimbatore" loading="lazy"></div>
+    <div class="atxt">
+      <h2>Your Trusted Gym in Coimbatore</h2>
+      <p>At undefined, we are committed to providing the highest quality food & dining experience to our customers in Coimbatore. Our experienced team and modern facilities ensure that you receive the best possible taste.</p>
+      <p>We believe in building long-term relationships with our customers through trust, quality, and excellent service. Contact us today to experience the difference.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. SERVICES -->
+<section id="services">
+  <div class="stag">Our Services</div>
+  <h2 class="stitle">What We Offer</h2>
+  <p class="ssub">Professional services delivered with expertise and care to meet all your needs.</p>
+  <div class="sgrid"><div class="sc">
+                <div class="si"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2'/><path d='M7 2v20'/><path d='M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7'/></svg></div>
+                <h3>Weight Training</h3>
+                <p>Professional weight training service with quality and care.</p>
+            </div><div class="sc">
+                <div class="si"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M18 8h1a4 4 0 0 1 0 8h-1'/><path d='M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z'/><line x1='6' y1='1' x2='6' y2='4'/><line x1='10' y1='1' x2='10' y2='4'/><line x1='14' y1='1' x2='14' y2='4'/></svg></div>
+                <h3>Cardio Workouts</h3>
+                <p>Professional cardio workouts service with quality and care.</p>
+            </div><div class="sc">
+                <div class="si"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'/></svg></div>
+                <h3>Personal Training</h3>
+                <p>Professional personal training service with quality and care.</p>
+            </div><div class="sc">
+                <div class="si"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><polygon points='12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26'/></svg></div>
+                <h3>Group Fitness Classes</h3>
+                <p>Professional group fitness classes service with quality and care.</p>
+            </div><div class="sc">
+                <div class="si"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='8' r='7'/><polyline points='8.21,13.89 7,23 12,20 17,23 15.79,13.88'/></svg></div>
+                <h3>Zumba & Dance</h3>
+                <p>Professional zumba & dance service with quality and care.</p>
+            </div><div class="sc">
+                <div class="si"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><polyline points='20,6 9,17 4,12'/></svg></div>
+                <h3>Yoga & Pilates</h3>
+                <p>Professional yoga & pilates service with quality and care.</p>
+            </div><div class="sc">
+                <div class="si"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2'/><circle cx='12' cy='7' r='4'/></svg></div>
+                <h3>Nutrition Counseling</h3>
+                <p>Professional nutrition counseling service with quality and care.</p>
+            </div><div class="sc">
+                <div class="si"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><polyline points='20,12 20,22 4,22 4,12'/><rect x='2' y='7' width='20' height='5'/><line x1='12' y1='22' x2='12' y2='7'/><path d='M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z'/><path d='M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z'/></svg></div>
+                <h3>Body Transformation</h3>
+                <p>Professional body transformation service with quality and care.</p>
+            </div></div>
+</section>
+
+<!-- 5. SIGNATURE SPOTLIGHT -->
+<section id="spotlight">
+  <div class="spot">
+    <div class="spot-img"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80" alt="Our Specialty" loading="lazy"></div>
+    <div class="spot-txt">
+      <div class="stag">Our Specialty</div>
+      <h2>Our Specialty</h2>
+      <p>Discover what makes undefined special in Coimbatore. Our flagship service designed to exceed your expectations.</p>
+      <a href="https://wa.me/919944962266?text=Hi%2C%20I%20found%20your%20website%20and%20want%20to%20know%20more%20about%20V-FIT%20Gym" class="bp">Enquire Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- 6. WHY CHOOSE US -->
+<section id="why">
+  <div class="stag">Why Choose Us</div>
+  <h2 class="stitle">Why V-FIT Gym</h2>
+  <div class="wgrid"><div class="wc">
+                <div class="wi"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M6.5 6.5h11v11h-11z'/><path d='M4 8v8'/><path d='M20 8v8'/><path d='M2 10h2'/><path d='M20 10h2'/><path d='M2 14h2'/><path d='M20 14h2'/></svg></div>
+                <h3>Modern Equipment</h3>
+                <p>Latest fitness machines and training equipment</p>
+            </div><div class="wc">
+                <div class="wi"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2'/><circle cx='12' cy='7' r='4'/></svg></div>
+                <h3>Expert Trainers</h3>
+                <p>Certified fitness professionals to guide you</p>
+            </div><div class="wc">
+                <div class="wi"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><polyline points='12,6 12,12 16,14'/></svg></div>
+                <h3>Flexible Hours</h3>
+                <p>Extended working hours to fit your schedule</p>
+            </div><div class="wc">
+                <div class="wi"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='8' r='7'/><polyline points='8.21,13.89 7,23 12,20 17,23 15.79,13.88'/></svg></div>
+                <h3>Proven Results</h3>
+                <p>Track record of helping members achieve fitness goals</p>
+            </div></div>
+</section>
+
+<!-- 7. HOW IT WORKS / PROCESS -->
+<section id="process">
+  <div class="stag">How It Works</div>
+  <h2 class="stitle">Simple Process</h2>
+  <div class="pgrid"><div class="pc">
+                <div class="pnum">1</div>
+                <h3>Browse Menu</h3>
+                <p>Check our delicious food options and specialties</p>
+            </div><div class="pc">
+                <div class="pnum">2</div>
+                <h3>Place Order</h3>
+                <p>Call us or visit to place your order</p>
+            </div><div class="pc">
+                <div class="pnum">3</div>
+                <h3>Fresh Preparation</h3>
+                <p>Our chefs prepare your meal with fresh ingredients</p>
+            </div><div class="pc">
+                <div class="pnum">4</div>
+                <h3>Enjoy Your Meal</h3>
+                <p>Relax and enjoy the authentic flavors</p>
+            </div></div>
+</section>
+
+<!-- 8. GALLERY -->
+<section id="gallery">
+  <div class="stag">Gallery</div>
+  <h2 class="stitle">See Our Work</h2>
+  <div class="ggrid"><div class="gi"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&q=80" alt="Gallery Image" loading="lazy"></div><div class="gi"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=400&q=80" alt="Gallery Image" loading="lazy"></div><div class="gi"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400&q=80" alt="Gallery Image" loading="lazy"></div><div class="gi"><img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&q=80" alt="Gallery Image" loading="lazy"></div><div class="gi"><img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=400&q=80" alt="Gallery Image" loading="lazy"></div><div class="gi"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&q=80" alt="Gallery Image" loading="lazy"></div></div>
+</section>
+
+
+
+<!-- 9. PRICING -->
+<section id="pricing">
+  <div class="stag">Pricing</div>
+  <h2 class="stitle">Our Packages</h2>
+  <div class="prgrid"><div class="prc">
+                <h3>Monthly</h3>
+                <div class="pr">₹1,999</div>
+                <ul><li>Gym Access</li><li>Basic Equipment</li><li>Locker Facility</li></ul>
+                <a href="https://wa.me/{{WA_NUM}}?text=Hi, I want to know about Monthly package" class="bp">Choose Plan</a>
+            </div><div class="prc ft">
+                <h3>Quarterly</h3>
+                <div class="pr">₹4,999</div>
+                <ul><li>Full Gym Access</li><li>Group Classes</li><li>Personal Trainer (2 Sessions)</li><li>Diet Chart</li></ul>
+                <a href="https://wa.me/{{WA_NUM}}?text=Hi, I want to know about Quarterly package" class="bp">Choose Plan</a>
+            </div><div class="prc">
+                <h3>Annual</h3>
+                <div class="pr">₹15,999</div>
+                <ul><li>Complete Access</li><li>Personal Trainer</li><li>Nutrition Plan</li><li>Body Composition Analysis</li><li>Free Guest Passes</li></ul>
+                <a href="https://wa.me/{{WA_NUM}}?text=Hi, I want to know about Annual package" class="bp">Choose Plan</a>
+            </div></div>
+</section>
+
+<!-- 10. OFFERS -->
+<section id="offers">
+  <div class="stag">Special Offers</div>
+  <h2 class="stitle">Current Promotions</h2>
+  <div class="ogrid"><div class="oc">
+                <h3>First Time Offer</h3>
+                <p>Special discount for new customers. Valid for limited time only.</p>
+                <span class="badge">20% OFF</span>
+            </div><div class="oc">
+                <h3>Festive Special</h3>
+                <p>Celebrate this season with exclusive offers on our services.</p>
+                <span class="badge">FESTIVAL OFFER</span>
+            </div><div class="oc">
+                <h3>Group Booking</h3>
+                <p>Special rates for group bookings and family packages.</p>
+                <span class="badge">GROUP DISCOUNT</span>
+            </div></div>
+</section>
+
+<!-- 11. TESTIMONIALS -->
+<section id="reviews">
+  <div class="stag">Customer Reviews</div>
+  <h2 class="stitle">What People Say</h2>
+  <div class="tsgrid"><div class="tc">
+                <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                <blockquote>"Excellent service and very professional staff. Highly recommended for quality work."</blockquote>
+                <div class="rv">
+                    <div class="ra">RK</div>
+                    <div class="ri">
+                        <h4>Rajesh Kumar</h4>
+                        <span>Coimbatore</span>
+                    </div>
+                </div>
+            </div><div class="tc">
+                <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                <blockquote>"Amazing experience! The quality exceeded my expectations. Will definitely come back."</blockquote>
+                <div class="rv">
+                    <div class="ra">PS</div>
+                    <div class="ri">
+                        <h4>Priya Sharma</h4>
+                        <span>Coimbatore</span>
+                    </div>
+                </div>
+            </div><div class="tc">
+                <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                <blockquote>"Very satisfied with the service. Great value for money and friendly staff."</blockquote>
+                <div class="rv">
+                    <div class="ra">AS</div>
+                    <div class="ri">
+                        <h4>Amit Singh</h4>
+                        <span>Coimbatore</span>
+                    </div>
+                </div>
+            </div></div>
+</section>
+
+<!-- 12. TEAM -->
+<section id="team">
+  <div class="stag">Our Team</div>
+  <h2 class="stitle">Meet the Experts</h2>
+  <div class="tmgrid"><div class="tmc">
+                <div class="tmph"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&q=80" alt="Rajesh Kumar" loading="lazy"></div>
+                <div class="tmi">
+                    <h3>Rajesh Kumar</h3>
+                    <p>Senior Expert</p>
+                </div>
+            </div><div class="tmc">
+                <div class="tmph"><img src="https://images.unsplash.com/photo-1597452485669-2c7bb5fef90d?w=300&q=80" alt="Priya Singh" loading="lazy"></div>
+                <div class="tmi">
+                    <h3>Priya Singh</h3>
+                    <p>Specialist</p>
+                </div>
+            </div><div class="tmc">
+                <div class="tmph"><img src="https://images.unsplash.com/photo-1550345332-09e3ac987658?w=300&q=80" alt="Amit Sharma" loading="lazy"></div>
+                <div class="tmi">
+                    <h3>Amit Sharma</h3>
+                    <p>Manager</p>
+                </div>
+            </div></div>
+</section>
+
+<!-- 13. FAQ -->
+<section id="faq">
+  <div class="stag">FAQ</div>
+  <h2 class="stitle">Common Questions</h2>
+  <div class="flist"><div class="fi">
+                <div class="fq">What are your operating hours?<span class="ft">+</span></div>
+                <div class="fa"><p>We are open from 9:00 AM to 11:00 PM, Monday to Sunday. We also offer home delivery services.</p></div>
+            </div><div class="fi">
+                <div class="fq">Do you offer home delivery?<span class="ft">+</span></div>
+                <div class="fa"><p>Yes, we provide home delivery within 5km radius. Delivery charges may apply based on distance.</p></div>
+            </div><div class="fi">
+                <div class="fq">Can I book a table in advance?<span class="ft">+</span></div>
+                <div class="fa"><p>Yes, you can book a table by calling us. We recommend booking during peak hours and weekends.</p></div>
+            </div></div>
+</section>
+
+<!-- 14. CONTACT -->
+<section id="contact">
+  <div class="stag">Contact</div>
+  <h2 class="stitle">Get In Touch</h2>
+  <div class="cgrid">
+    <div class="ci">
+      <h3>Visit V-FIT Gym</h3>
+      <div class="citem">
+                <div class="cic"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z'/></svg></div>
+                <div>
+                    <h4>Call Us</h4>
+                    <p>+919944962266</p>
+                </div>
+            </div><div class="citem">
+                <div class="cic"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z'/><circle cx='12' cy='10' r='3'/></svg></div>
+                <div>
+                    <h4>Visit Us</h4>
+                    <p>undefined, Coimbatore</p>
+                </div>
+            </div><div class="citem">
+                <div class="cic"><svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><polyline points='12,6 12,12 16,14'/></svg></div>
+                <div>
+                    <h4>Timing</h4>
+                    <p>9:00 AM - 9:00 PM</p>
+                </div>
+            </div>
+      <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap">
+        <span style="background:var(--card);border:1px solid var(--bdr);padding:6px 14px;border-radius:20px;font-size:.8rem">UPI</span>
+        <span style="background:var(--card);border:1px solid var(--bdr);padding:6px 14px;border-radius:20px;font-size:.8rem">Cash</span>
+        <span style="background:var(--card);border:1px solid var(--bdr);padding:6px 14px;border-radius:20px;font-size:.8rem">Cards</span>
+      </div>
+    </div>
+    <div class="mapw">
+      <iframe src="https://maps.google.com/maps?q=V-FIT%20Gym+Coimbatore&output=embed" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer><div class="fc">
+  <h3>V-FIT Gym</h3>
+  <p>Experience quality gym & fitness at undefined in Coimbatore. We are committed to providing excellent service and customer satisfaction.</p>
+  <div class="fb">© 2026 V-FIT Gym Coimbatore · Designed with ❤️ by <a href="https://vedamvision.com">Vedamvision</a> · <a href="https://wa.me/918889121215?text=Hi%2C+I+want+a+website+like+this">Get yours Website</a></div>
+</div></footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/919944962266?text=Hi%2C%20I%20found%20your%20website%20and%20want%20to%20know%20more%20about%20V-FIT%20Gym" class="wf"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a>
+
+<!-- MOBILE BOTTOM NAV: Home | Business-Specific | Contact -->
+<div class="mn"><div class="mni">
+  <a href="#home" class="mna"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg><span>Home</span></a>
+  <a href="#services" class="mna"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6.5 6.5h11"/><path d="M6.5 17.5h11"/><path d="M6.5 12h11"/></svg><span>Workouts</span></a>
+  <a href="#contact" class="mna"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.11 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg><span>Contact</span></a>
+</div></div>
+
+<script>
+let cs=0;const sl=document.querySelectorAll('.hs'),dt=document.querySelectorAll('.hd');
+function ns(){sl[cs].classList.remove('a');dt[cs]&&dt[cs].classList.remove('a');cs=(cs+1)%sl.length;sl[cs].classList.add('a');dt[cs]&&dt[cs].classList.add('a')}
+setInterval(ns,5000);
+document.querySelectorAll('.fq').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('act')));
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',function(e){e.preventDefault();const t=document.querySelector(this.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}));
+</script>
+</body>
+</html>
